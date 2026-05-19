@@ -1,0 +1,350 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>NUTRI-A APP</title>
+<link href="https://fonts.googleapis.com/css2?family=Pretendard:wght@400;500;700;800&display=swap" rel="stylesheet">
+<style>
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:'Pretendard',sans-serif;
+}
+
+body{
+background:#edf4ff;
+display:flex;
+justify-content:center;
+padding:40px 20px;
+}
+
+.phone{
+width:390px;
+min-height:844px;
+background:white;
+border-radius:40px;
+padding:24px;
+box-shadow:0 20px 50px rgba(0,0,0,0.12);
+position:relative;
+overflow:hidden;
+}
+
+.top{
+display:flex;
+justify-content:space-between;
+align-items:center;
+margin-bottom:24px;
+}
+
+.logo{
+font-size:30px;
+font-weight:800;
+color:#1976d2;
+}
+
+.profile{
+width:46px;
+height:46px;
+border-radius:50%;
+background:#dbeafe;
+display:flex;
+align-items:center;
+justify-content:center;
+font-size:24px;
+}
+
+.hyriion-card{
+background:linear-gradient(135deg,#1976d2,#42a5f5);
+border-radius:30px;
+padding:24px;
+color:white;
+position:relative;
+overflow:hidden;
+margin-bottom:22px;
+}
+
+.hyriion-card img{
+width:110px;
+position:absolute;
+right:10px;
+bottom:0;
+}
+
+.hyriion-card h2{
+font-size:26px;
+margin-bottom:12px;
+}
+
+.hyriion-card p{
+font-size:18px;
+line-height:1.6;
+max-width:200px;
+}
+
+.section-title{
+font-size:22px;
+font-weight:700;
+margin:24px 0 16px;
+}
+
+.gauge-card{
+background:white;
+border-radius:24px;
+padding:20px;
+margin-bottom:16px;
+box-shadow:0 8px 20px rgba(0,0,0,0.05);
+}
+
+.gauge-top{
+display:flex;
+justify-content:space-between;
+margin-bottom:10px;
+font-weight:700;
+}
+
+.bar{
+width:100%;
+height:14px;
+background:#e5e7eb;
+border-radius:20px;
+overflow:hidden;
+}
+
+.fill{
+height:100%;
+border-radius:20px;
+background:linear-gradient(90deg,#1976d2,#60a5fa);
+}
+
+.feature-grid{
+display:grid;
+grid-template-columns:1fr 1fr;
+gap:14px;
+margin-top:10px;
+}
+
+.feature{
+background:white;
+padding:18px;
+border-radius:24px;
+box-shadow:0 8px 20px rgba(0,0,0,0.05);
+min-height:140px;
+}
+
+.feature-icon{
+font-size:34px;
+margin-bottom:14px;
+}
+
+.feature h3{
+font-size:18px;
+margin-bottom:8px;
+}
+
+.feature p{
+font-size:13px;
+line-height:1.6;
+color:#666;
+}
+
+.community{
+background:#fff7ed;
+border-radius:28px;
+padding:20px;
+margin-top:24px;
+}
+
+.community h3{
+font-size:22px;
+margin-bottom:12px;
+}
+
+.challenge{
+background:white;
+padding:14px;
+border-radius:18px;
+margin-top:12px;
+display:flex;
+justify-content:space-between;
+align-items:center;
+}
+
+.challenge button{
+background:#1976d2;
+color:white;
+border:none;
+padding:10px 16px;
+border-radius:14px;
+font-weight:700;
+}
+
+.bottom-nav{
+position:sticky;
+bottom:0;
+margin-top:30px;
+background:white;
+padding:16px;
+border-radius:24px;
+display:flex;
+justify-content:space-around;
+box-shadow:0 -5px 20px rgba(0,0,0,0.05);
+}
+
+.nav-item{
+text-align:center;
+font-size:13px;
+color:#666;
+}
+
+.nav-item.active{
+color:#1976d2;
+font-weight:700;
+}
+
+.camera-btn{
+position:absolute;
+right:24px;
+bottom:100px;
+width:70px;
+height:70px;
+border-radius:50%;
+background:#1976d2;
+color:white;
+font-size:30px;
+border:none;
+box-shadow:0 12px 24px rgba(25,118,210,0.4);
+cursor:pointer;
+}
+
+@media(max-width:500px){
+body{
+padding:0;
+}
+.phone{
+width:100%;
+border-radius:0;
+min-height:100vh;
+}
+}
+</style>
+</head>
+<body>
+
+<div class="phone">
+
+<div class="top">
+<div class="logo">NUTRI-A</div>
+<div class="profile">🦁</div>
+</div>
+
+<div class="hyriion-card">
+<h2>하이리온</h2>
+<p>
+지금은 단백질이 필요해! 💪<br>
+오늘 영양 목표의 65%를 달성했어요.
+</p>
+<img src="https://i.imgur.com/JR6QK6E.png">
+</div>
+
+<div class="section-title">오늘의 영양 상태</div>
+
+<div class="gauge-card">
+<div class="gauge-top">
+<span>단백질</span>
+<span>65%</span>
+</div>
+<div class="bar">
+<div class="fill" style="width:65%"></div>
+</div>
+</div>
+
+<div class="gauge-card">
+<div class="gauge-top">
+<span>탄수화물</span>
+<span>82%</span>
+</div>
+<div class="bar">
+<div class="fill" style="width:82%"></div>
+</div>
+</div>
+
+<div class="section-title">핵심 기능</div>
+
+<div class="feature-grid">
+
+<div class="feature">
+<div class="feature-icon">📸</div>
+<h3>AI 음식 분석</h3>
+<p>식사 사진 한 장으로 영양 성분 자동 분석</p>
+</div>
+
+<div class="feature">
+<div class="feature-icon">🍱</div>
+<h3>학식 연동</h3>
+<p>한양대 학식 메뉴 자동 불러오기</p>
+</div>
+
+<div class="feature">
+<div class="feature-icon">☕</div>
+<h3>교내카페</h3>
+<p>투썸/사자후 칼로리 자동 기록</p>
+</div>
+
+<div class="feature">
+<div class="feature-icon">🦁</div>
+<h3>하이리온 성장</h3>
+<p>식단 관리에 따라 캐릭터 변화</p>
+</div>
+
+</div>
+
+<div class="community">
+<h3>🔥 챌린지 모드</h3>
+<p>친구들과 건강 식단 공유하기</p>
+
+<div class="challenge">
+<div>
+<b>7일 단백질 챌린지</b><br>
+<small>현재 참여자 124명</small>
+</div>
+<button onclick="joinChallenge()">참여</button>
+</div>
+
+<div class="challenge">
+<div>
+<b>오늘의 건강식 인증</b><br>
+<small>커뮤니티 인기 게시글</small>
+</div>
+<button onclick="showFeed()">보기</button>
+</div>
+</div>
+
+<button class="camera-btn" onclick="analyzeFood()">📷</button>
+
+<div class="bottom-nav">
+<div class="nav-item active">🏠<br>홈</div>
+<div class="nav-item">📸<br>분석</div>
+<div class="nav-item">👥<br>커뮤니티</div>
+<div class="nav-item">👤<br>MY</div>
+</div>
+
+</div>
+
+<script>
+function analyzeFood(){
+alert('AI가 음식 사진을 분석중입니다! 🍽️');
+}
+
+function joinChallenge(){
+alert('챌린지 참여 완료! 🔥');
+}
+
+function showFeed(){
+alert('학우들의 건강 식단 피드를 불러옵니다! 🥗');
+}
+</script>
+
+</body>
+</html>
